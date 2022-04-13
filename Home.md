@@ -1,4 +1,4 @@
 Welcome to the MissileWarsX wiki!
 
 ### Quick Links:
-- TBA
+- [Configuring MissieWarsX](https://github.com/encodeous/MissileWarsX/wiki/Configuring-MissileWarsX)
