@@ -1,4 +1,4 @@
-*This page will contain the documentation for Configuring MissileWarsX*
+*This page contains the documentation for Configuring MissileWarsX*
 
 # Main/Global Configuration (`config.yml`)
 
@@ -45,3 +45,16 @@
 `use-helmets` (Default: `false`) - Determines whether the leather helmet is given to players.
 
 `items` - A list of items and their ids. The ids should not be changed, but the items may be swapped out to be other reasonable items. These items are serialized as Bukkit item stacks.
+
+# Lobby Configuration (`lobbies.yml`)
+
+`lobbies` - A list of lobby objects with the first being lobby `1`.
+
+`use-auto-join` - Determines whether the lobby uses the `mwx_template_auto` or `mwx_template_manual` template world. The join locations are also different.
+
+`max-players-per-team` - Maximal allowed number of players on a given team in the lobby.
+
+`lobby-type` - Determines the type of lobby. See below for the types:
+- `NORMAL`: A regular MissileWars lobby.
+- `RANKED`: A lobby where matches count towards trueskill rating.
+- `PRACTICE`: A lobby where players are given creative mode and access to commands that are useful for practicing game strategies and mechanics. This type of lobby does not record statistics.
