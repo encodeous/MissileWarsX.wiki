@@ -1,5 +1,4 @@
+Welcome to the MissileWarsX wiki!
+
 ### Quick Links:
 - TBA
-
-
-Welcome to the MissileWarsX wiki!
