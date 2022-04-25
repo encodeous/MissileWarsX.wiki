@@ -6,7 +6,7 @@
 
 `resupply-seconds` (Default: `15`) - The number of seconds in-between item drops.
 
-`tps-critical-threshold`` (Default: `10`) - The threshold of TPS (when below) at which MissileWarsX will defensively reset lobbies. This is to mitigate potential lag machines or instabilities.
+`tps-critical-threshold` (Default: `10`) - The threshold of TPS (when below) at which MissileWarsX will defensively reset lobbies. This is to mitigate potential lag machines or instabilities.
 
 `use-fast-break` (Default: `true`) - Enables the fast break feature. For default speeds, see below.
 
