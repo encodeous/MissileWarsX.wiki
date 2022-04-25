@@ -2,7 +2,7 @@
 
 # Main/Global Configuration (`config.yml`)
 
-`stationary-fireball-explode`` (Default: `true`) - Determines whether fireballs should explode when missiles collide with them.
+`stationary-fireball-explode` (Default: `true`) - Determines whether fireballs should explode when missiles collide with them.
 
 `resupply-seconds` (Default: `15`) - The number of seconds in-between item drops.
 
